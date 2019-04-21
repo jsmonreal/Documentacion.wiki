@@ -1,0 +1,1 @@
+[Configurar ESLint](https://medium.com/@bacabange/configurar-eslint-en-react-y-visual-code-b08dfb89bfb)
