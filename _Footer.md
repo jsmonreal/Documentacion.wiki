@@ -1,0 +1,1 @@
+[Google Docs GIT](https://docs.google.com/document/d/1mEL-yA_gAU1vyIC5dguXo_aiHPi4wDC5lYa2pKvfesw/edit)
